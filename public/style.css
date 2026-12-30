@@ -81,6 +81,13 @@ input {
   color: var(--color-text);
 }
 
+select {
+  font-size: inherit;
+  font-family: inherit;
+  padding: 0.5rem;
+  color: var(--color-text);
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
